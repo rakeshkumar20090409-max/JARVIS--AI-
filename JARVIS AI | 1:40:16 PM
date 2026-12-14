@@ -1,0 +1,335 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: http://localhost:8158/index.html
+Subject: JARVIS AI | 1:40:17 PM
+Date: Mon, 14 Dec 2026 13:40:17 +0530
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--kYxHzM5rhFvDxTKHBwvTcCIEOW2fOuUsatR98bXPRP----"
+
+
+------MultipartBoundary--kYxHzM5rhFvDxTKHBwvTcCIEOW2fOuUsatR98bXPRP----
+Content-Type: text/html
+Content-ID: <frame-AD0AE1D777CDABE86F1D17B4A606856B@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: http://localhost:8158/index.html
+
+<!DOCTYPE html><html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-359a2dde-c2c4-4144-b7df-5f6b28cca43a@mhtml.blink" /><link rel="stylesheet" type="text/css" href="cid:css-5ef044a0-2ad9-432c-9e1a-477de74de728@mhtml.blink" /><!-- Injected code, this is not present in original code --><meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content">
+    
+    
+    <!-- Injected code, this is not present in original code -->
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#030c19">
+<title>JARVIS AI | 1:40:17 PM</title>
+
+
+</head><c-toggler style="transform: translate(2px, 338px); display: none;"></c-toggler>
+
+<body>
+
+<header>J.A.R.V.I.S.</header>
+<div class="status">● SYSTEM ONLINE · PERSONAL AI</div>
+
+<nav>
+<button>HOME</button>
+<button>AI CHAT</button>
+<button>TOOLS</button>
+<button>SETTINGS</button>
+</nav>
+
+<main>
+
+<section id="home" class="page">
+<div class="panel center">
+<p class="muted">PERSONAL INTELLIGENCE SYSTEM</p>
+<h2>WELCOME BACK</h2>
+<div class="reactor"><div class="core">J</div></div>
+<h2>I AM JARVIS</h2>
+<p>உங்களுக்கு எப்படி உதவலாம்?</p>
+<div id="reply">Hello! I am JARVIS, your personal assistant. வணக்கம்!</div>
+
+<button class="mic" id="micBtn">🎙</button>
+<p id="micStatus" class="muted">Ready</p>
+
+<textarea id="homeInput" rows="2" placeholder="Ask JARVIS anything..."></textarea>
+<div class="row">
+<button>SEND ↗</button>
+<button>🔊 SPEAK</button>
+</div>
+</div>
+</section>
+
+<section id="chat" class="page hidden">
+<div class="panel">
+<h2>AI COMMUNICATION</h2>
+<div id="messages"><div class="msg user"><small>YOU</small><div>how are you</div></div><div class="msg jarvis"><small>JARVIS</small><div>I received your command: how are you. My advanced AI brain needs a secure online AI connection to answer this question.</div></div><div class="msg user"><small>YOU</small><div>hi Jarvis how are you</div></div><div class="msg jarvis"><small>JARVIS</small><div>Hello! I am JARVIS, your personal assistant. வணக்கம்!</div></div><div class="msg user"><small>YOU</small><div>hi Jarvis how are you</div></div><div class="msg jarvis"><small>JARVIS</small><div>Hello! I am JARVIS, your personal assistant. வணக்கம்!</div></div><div class="msg user"><small>YOU</small><div>Hi Jarvis</div></div><div class="msg jarvis"><small>JARVIS</small><div>Hello! I am JARVIS, your personal assistant. வணக்கம்!</div></div></div>
+<textarea id="chatInput" rows="2" placeholder="Type your message..."></textarea>
+<div class="row">
+<button>SEND</button>
+<button>SPEAK</button>
+<button>CLEAR</button>
+</div>
+</div>
+</section>
+
+<section id="tools" class="page hidden">
+<div class="panel">
+<h2>QUICK TOOLS</h2>
+
+<button class="tool">🌐 WEB SEARCH</button>
+<button class="tool">☀ WEATHER</button>
+<button class="tool">🕒 TIME</button>
+<button class="tool">📅 DATE</button>
+<button class="tool">⏰ REMINDER</button>
+<button class="tool">✉ EMAIL</button>
+<button class="tool">💬 AI CHAT</button>
+
+<div id="toolResult" class="panel">Hello! I am JARVIS, your personal assistant. வணக்கம்!</div>
+</div>
+</section>
+
+<section id="settings" class="page hidden">
+<div class="panel">
+<h2>SYSTEM SETTINGS</h2>
+
+<label>Speech recognition language</label>
+<select id="language">
+<option value="en-IN">English India</option>
+<option value="ta-IN">தமிழ்</option>
+</select>
+
+<label>Voice output</label>
+<select id="voiceMode">
+<option value="auto">Natural device voice</option>
+<option value="lower">Prefer lower-pitched voice</option>
+<option value="off">Disable voice</option>
+</select>
+
+<label>Secure AI server URL</label>
+<input id="serverURL" type="url" placeholder="https://your-site.netlify.app/.netlify/functions/chat">
+
+<button>SAVE SETTINGS</button>
+<button>TEST AI CONNECTION</button>
+
+<p class="muted">
+The server URL must point to your deployed secure AI function.
+Never enter your secret API key here.
+</p>
+
+<div id="connection">AI connection: Demo mode</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+JARVIS AI · FUTURE TECHNOLOGY<br>
+ENGLISH + TAMIL
+</footer>
+
+
+
+
+
+
+
+  
+</body></html>
+------MultipartBoundary--kYxHzM5rhFvDxTKHBwvTcCIEOW2fOuUsatR98bXPRP----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-5ef044a0-2ad9-432c-9e1a-477de74de728@mhtml.blink
+
+@charset "utf-8";
+
+* { box-sizing: border-box; }
+
+body { margin: 0px; background: radial-gradient(circle, rgb(16, 59, 90), rgb(3, 9, 20) 75%); color: rgb(233, 250, 255); font-family: Arial, sans-serif; min-height: 100vh; }
+
+header { padding: 20px; text-align: center; border-bottom: 1px solid rgb(8, 124, 168); color: rgb(54, 220, 255); font-size: 25px; letter-spacing: 5px; font-weight: bold; text-shadow: cyan 0px 0px 15px; }
+
+.status { text-align: center; color: rgb(69, 255, 180); font-size: 12px; margin: 12px; }
+
+nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 7px; padding: 10px; }
+
+button { background: rgb(7, 59, 91); color: white; border: 1px solid rgb(39, 207, 255); border-radius: 9px; padding: 11px 14px; font-size: 14px; cursor: pointer; }
+
+button:active { background: rgb(8, 124, 168); }
+
+main { max-width: 700px; margin: auto; padding: 12px; }
+
+.panel { background: rgba(6, 26, 43, 0.875); border: 1px solid rgb(18, 107, 141); border-radius: 15px; padding: 17px; margin-bottom: 15px; box-shadow: rgba(0, 123, 181, 0.2) 0px 0px 20px; }
+
+.reactor { width: 180px; height: 180px; border-radius: 50%; border: 3px solid rgb(39, 221, 255); margin: 20px auto; display: grid; place-items: center; box-shadow: cyan 0px 0px 25px, rgb(8, 125, 255) 0px 0px 60px, cyan 0px 0px 30px inset; animation: 3s ease 0s infinite normal none running pulse; }
+
+.core { width: 110px; height: 110px; border-radius: 50%; display: grid; place-items: center; background: radial-gradient(circle, rgb(61, 234, 255), rgb(7, 81, 124), rgb(3, 16, 27)); font-size: 65px; font-weight: bold; text-shadow: white 0px 0px 15px; }
+
+@keyframes pulse { 
+  50% { transform: scale(1.04); box-shadow: cyan 0px 0px 45px, rgb(8, 125, 255) 0px 0px 90px; }
+}
+
+h2 { color: rgb(54, 223, 255); font-size: 19px; }
+
+.center { text-align: center; }
+
+input, textarea, select { width: 100%; padding: 13px; margin: 7px 0px; border: 1px solid rgb(22, 137, 181); border-radius: 9px; background: rgb(3, 19, 34); color: white; font-size: 15px; }
+
+textarea { resize: vertical; }
+
+.row { display: flex; gap: 8px; flex-wrap: wrap; }
+
+.row > * { flex: 1 1 0%; }
+
+#messages { height: 280px; overflow-y: auto; border: 1px solid rgb(18, 81, 109); border-radius: 10px; padding: 10px; background: rgb(2, 14, 26); }
+
+.msg { padding: 10px; margin: 8px 0px; border-radius: 9px; white-space: pre-wrap; line-height: 1.5; }
+
+.user { background: rgb(12, 64, 93); margin-left: 25px; }
+
+.jarvis { background: rgb(9, 42, 61); margin-right: 25px; border-left: 3px solid rgb(38, 223, 255); }
+
+.msg small { display: block; color: rgb(84, 223, 255); font-weight: bold; margin-bottom: 4px; }
+
+#reply { line-height: 1.6; min-height: 55px; }
+
+.mic { width: 75px; height: 75px; border-radius: 50%; font-size: 30px; background: rgb(7, 83, 124); box-shadow: cyan 0px 0px 20px; }
+
+.mic.active { background: rgb(138, 38, 52); }
+
+.tool { margin: 4px 0px; }
+
+small, .muted { color: rgb(142, 182, 200); }
+
+footer { text-align: center; color: rgb(91, 154, 178); font-size: 11px; padding: 20px; }
+
+.hidden { display: none; }
+------MultipartBoundary--kYxHzM5rhFvDxTKHBwvTcCIEOW2fOuUsatR98bXPRP----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-359a2dde-c2c4-4144-b7df-5f6b28cca43a@mhtml.blink
+
+@charset "utf-8";
+
+﻿html[console-only], html[console-only] body { width: 100%; height: 100%; margin: 0px; overflow: hidden; background: var(--primary-color, #313131) !important; }
+
+c-console { --console-background: #313131; --console-background-text: #eee; --console-surface: #313131; --console-surface-text: #eee; --console-control: #414141; --console-control-text: #d6d3d3; --console-active: #555; --console-active-text: #fff; --console-border: rgba(204, 204, 204, 0.35); --console-muted: #aaa; --console-placeholder: #929292; --console-scrollbar: #666; --console-danger: #ff9b9b; --console-danger-fill: #a00000; --console-warning-fill: #ffb95c; --console-error-surface: #422; --console-warning-surface: #633; --console-link: #99f; --console-accent: rgb(120, 105, 225); --console-function: rgb(145, 136, 168); --console-success: rgb(59, 161, 59); box-sizing: border-box; display: flex; -webkit-box-orient: vertical; -webkit-box-direction: normal; flex-direction: column; position: fixed; top: var(--console-viewport-top, 0); left: var(--console-viewport-left, 0); width: var(--console-viewport-width, 100vw); height: var(--console-viewport-height, 100dvh); min-height: 0px; overflow: hidden; z-index: 99998; background: var(--console-background); color: var(--console-background-text); font-family: var(--app-font-family, Verdana, Geneva, Tahoma, sans-serif); color-scheme: dark; }
+
+html[console-only] c-console { --console-background: var(--primary-color, #313131); --console-background-text: var(--primary-text-color, #eee); --console-surface: var(--secondary-color, var(--primary-color, #313131)); --console-surface-text: var( --secondary-text-color, var(--primary-text-color, #eee) ); --console-control: var( --popup-background-color, var(--secondary-color, #414141) ); --console-control-text: var( --popup-text-color, var(--secondary-text-color, #d6d3d3) ); --console-active: var(--active-color, #555); --console-active-text: var(--active-text-color, #fff); --console-border: var(--border-color, rgba(204, 204, 204, 0.35)); --console-muted: var(--secondary-text-color, #aaa); --console-placeholder: var(--secondary-text-color, #929292); --console-scrollbar: var(--scrollbar-color, #666); --console-danger: var(--error-text-color, #ff9b9b); --console-danger-fill: var(--danger-color, #a00000); --console-warning-fill: var(--error-text-color, #ffb95c); --console-link: var(--link-text-color, #99f); --console-accent: var(--active-color, rgb(120, 105, 225)); --console-function: var(--secondary-text-color, rgb(145, 136, 168)); --console-success: var(--success-text-color, rgb(59, 161, 59)); }
+
+html[theme-type="light"] c-console { color-scheme: light; }
+
+c-console[standalone] { position: absolute; inset: 0px; width: auto; height: auto; }
+
+.__c-action { min-height: 32px; padding: 5px 8px; border: 0px; border-radius: 3px; background: rgba(0, 0, 0, 0); color: var(--console-surface-text); font-style: inherit; font-variant: inherit; font-weight: inherit; font-stretch: inherit; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-size: 0.76rem; touch-action: manipulation; }
+
+.__c-action:active { background: var(--console-active); color: var(--console-active-text); }
+
+.__c-action-danger { color: var(--console-danger); }
+
+.__c-context { box-sizing: border-box; max-width: 112px; min-height: 32px; padding: 4px 20px 4px 6px; border: 0px; border-radius: 3px; outline: none; background: var(--console-control); color: var(--console-control-text); font-style: inherit; font-variant: inherit; font-weight: inherit; font-stretch: inherit; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-size: 0.7rem; }
+
+.__c-context:focus-visible { outline: 1px solid var(--console-active); outline-offset: -1px; }
+
+.__c-context:disabled { opacity: 0.55; }
+
+c-output { display: block; -webkit-box-flex: 1; flex: 1 1 100%; min-height: 0px; overflow: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--console-scrollbar) rgba(0,0,0,0); }
+
+c-output > .variable-virtual-spacer, c-output > .variable-virtual-items { display: block; width: 100%; }
+
+c-input { box-sizing: border-box; display: flex; -webkit-box-align: end; align-items: flex-end; gap: 6px; width: 100%; min-height: 96px; padding: 7px 7px max(8px,env(safe-area-inset-bottom)); background: var(--console-surface); color: var(--console-surface-text); }
+
+c-input::before { content: ">>"; align-self: flex-start; padding-top: 9px; color: var(--console-accent); font: italic 13px / 1 "Courier New", Courier, monospace; }
+
+#__c-input { box-sizing: border-box; display: block; -webkit-box-flex: 1; flex: 1 1 auto; width: 100%; min-width: 0px; min-height: 82px; max-height: 120px; margin: 0px; padding: 7px 3px; border: 0px; outline: none; resize: none; overflow-y: auto; background: rgba(0, 0, 0, 0); color: var(--console-surface-text); font: 13px / 1.45 "Courier New", Courier, monospace; caret-color: currentcolor !important; }
+
+c-input-actions { display: flex; -webkit-box-flex: 0; flex: 0 0 auto; -webkit-box-align: center; align-items: center; gap: 2px; padding-bottom: 2px; }
+
+#__c-input::-webkit-input-placeholder { color: var(--console-placeholder); opacity: 0.75; }
+
+#__c-input::placeholder { color: var(--console-placeholder); opacity: 0.75; }
+
+@supports (-webkit-touch-callout: none) {
+  #__c-input, .__c-context { font-size: 16px; }
+}
+
+#__c-input:disabled { opacity: 0.55; }
+
+c-message { box-sizing: border-box; display: flex; position: relative; flex-wrap: wrap; min-height: 45px; padding: 5px 7px 4px; border-bottom: 1px solid var(--console-border); background: var(--console-surface); color: var(--console-surface-text); font-size: 0.9rem; }
+
+c-message[log-level="error"] { background: var(--console-error-surface); }
+
+@supports (color: color-mix(in srgb, red 50%, transparent)) {
+  c-message[log-level="error"] { background: color-mix(in srgb, var(--console-danger-fill) 16%, var(--console-surface)); }
+}
+
+c-message[log-level="warn"] { background: var(--console-warning-surface); }
+
+@supports (color: color-mix(in srgb, red 50%, transparent)) {
+  c-message[log-level="warn"] { background: color-mix(in srgb, var(--console-warning-fill) 20%, var(--console-surface)); }
+}
+
+c-text, c-code { box-sizing: border-box; display: block; width: 100%; max-width: 100%; padding: 2px 4px; overflow-wrap: anywhere; white-space: pre-wrap; font: 0.9rem / 1.45 Verdana, Geneva, Tahoma, sans-serif; }
+
+c-code { position: relative; padding-right: 42px; overflow-x: auto; color: var(--console-surface-text); font-family: "Courier New", Courier, monospace; white-space: pre-wrap; cursor: pointer; }
+
+c-code::before { content: ">>"; padding-right: 5px; font-style: italic; }
+
+c-code::after { content: "use"; position: absolute; top: 1px; right: 1px; padding: 1px 6px; border-radius: 3px; background: var(--console-active); color: var(--console-active-text); font: .62rem/1.4 var(--app-font-family, sans-serif); }
+
+c-stack { box-sizing: border-box; display: flex; -webkit-box-flex: 1; flex: 1 0 100%; -webkit-box-pack: justify; justify-content: space-between; gap: 8px; min-width: 0px; margin-top: 3px; padding: 3px 4px 0px; color: var(--console-muted); opacity: 0.8; font-size: 0.7rem; }
+
+c-date, c-trace { min-width: 0px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+c-trace { direction: rtl; text-align: right; }
+
+c-object { color: var(--console-link); text-decoration: underline; }
+
+c-line { display: block; }
+
+c-line > c-text { display: inline; width: auto; padding: 0px; }
+
+c-key { margin-right: 5px; color: var(--console-accent); font-size: 0.9rem; }
+
+c-text.__c-boolean, c-text.__c-number, c-text.__c-symbol { color: var(--console-accent); }
+
+c-text.__c-function { color: var(--console-function); font-family: "Courier New", Courier, monospace; }
+
+c-text.__c-object, c-text.__c-undefined { color: var(--console-success); }
+
+c-text.__c-string { color: var(--console-success); }
+
+c-text.__c-string:not(.no-quotes)::before { content: "\""; margin-right: 2px; }
+
+c-text.__c-string:not(.no-quotes)::after { content: "\""; margin-left: 2px; }
+
+c-group { display: none; margin-left: 14px; }
+
+c-type[type="body-toggler"] { cursor: pointer; user-select: none; }
+
+c-type[type="body-toggler"].__show-data + c-group { display: block; }
+
+c-type[type="body-toggler"]::before { display: inline-block; content: "▸"; margin-right: 3px; }
+
+c-type[type="body-toggler"]::after { content: " {…}"; }
+
+c-type[type="body-toggler"].__show-data::before { content: "▾"; }
+
+c-type[type="body-toggler"].__show-data::after { display: none; }
+
+c-table { display: table; width: 100%; border-collapse: collapse; color: var(--console-surface-text); }
+
+c-table c-row { display: table-row; border-bottom: 1px solid var(--console-border); }
+
+c-table c-cell { display: table-cell; padding: 5px; }
+
+c-toggler { position: fixed; top: 0px; left: 0px; width: 30px; height: 30px; border-radius: 50%; z-index: 99999; opacity: 0.5; background-color: rgb(255, 255, 255); background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAQAAABKfvVzAAAACXBIWXMAAA7DAAAOwwHHb6hkAAAAGXRFWHRTb2Z0d2FyZQB3d3cuaW5rc2NhcGUub3Jnm+48GgAAAE9JREFUOMtjYBh0gBHO+k+cSkYilcPVMpHqpIHRwIgUFERp+I8SekQ5CY8WXH7AqYWJyGglqIERV3QykaYcV7DiSSwsODw8yJIGdTPQIAQAg9gKJl7UINwAAAAASUVORK5CYII="); background-position: center center; background-repeat: no-repeat; background-size: 24px; box-shadow: rgba(0, 0, 0, 0.4) -2px 2px 8px; touch-action: none; }
+
+c-toggler:active { opacity: 0.8; }
+
+[hidden] { display: none !important; }
+
+@supports not (height: 100dvh) {
+  c-console { height: var(--console-viewport-height, 100vh); }
+}
+------MultipartBoundary--kYxHzM5rhFvDxTKHBwvTcCIEOW2fOuUsatR98bXPRP------
